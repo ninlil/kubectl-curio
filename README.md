@@ -29,6 +29,14 @@ checks every value as you type.
 
 ## Install
 
+With [krew](https://krew.sigs.k8s.io):
+
+```sh
+kubectl krew install curio
+```
+
+Or with Go:
+
 ```sh
 go install github.com/ninlil/kubectl-curio@latest
 ```
@@ -53,8 +61,25 @@ Release archives for Linux, macOS and Windows are on the
 Pushing a tag such as `v1.2.3` runs the release workflow
 (`.github/workflows/release.yml`). [GoReleaser](https://goreleaser.com) builds
 the binaries with the tag as their version (`-X main.version`) and attaches the
-archives to a GitHub release. Try the configuration locally with
-`goreleaser build --snapshot --single-target --clean`.
+archives to a GitHub release. Then
+[krew-release-bot](https://github.com/rajatjindal/krew-release-bot) renders
+`.krew.yaml` with the new tag and checksums and opens a pull request in
+[krew-index](https://github.com/kubernetes-sigs/krew-index). Tags with a
+suffix, such as `v1.2.3-rc.1`, become prereleases and stay out of krew.
+
+The first version must be added to krew-index by hand: render `.krew.yaml`
+for the released tag (replace each `addURIAndSha` line with `uri:` and
+`sha256:` from the release's `checksums.txt`), then open a pull request that
+adds it as `plugins/curio.yaml`.
+
+To try a release locally:
+
+```sh
+GORELEASER_CURRENT_TAG=v0.0.1 goreleaser release --snapshot --clean --skip=publish
+kubectl krew install --manifest=curio.yaml --archive=dist/kubectl-curio_v0.0.1_linux_amd64.tar.gz
+```
+
+where `curio.yaml` is `.krew.yaml` rendered for `v0.0.1` as above.
 
 ## Quick start
 

@@ -32,13 +32,18 @@ archives:
     format_overrides:
       - goos: windows
         formats: [zip]
-    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    # The tag (v1.2.3) is in the name so .krew.yaml can build the URL from it.
+    name_template: "{{ .ProjectName }}_{{ .Tag }}_{{ .Os }}_{{ .Arch }}"
     files:
       - LICENSE
       - README.md
 
 checksum:
   name_template: checksums.txt
+
+release:
+  # Tags like v1.2.3-rc.1 become prereleases, which krew-release-bot skips.
+  prerelease: auto
 
 changelog:
   sort: asc

@@ -1,0 +1,64 @@
+apiVersion: krew.googlecontainertools.github.com/v1alpha2
+kind: Plugin
+metadata:
+  name: curio
+spec:
+  version: {{ .TagName }}
+  homepage: https://github.com/ninlil/kubectl-curio
+  shortDescription: Browse resource schemas as a tree and edit manifests
+  description: |
+    Opens the OpenAPI schema of any resource, built-in or custom (CRD), as an
+    interactive tree in the terminal: like kubectl explain, but browsable,
+    with descriptions, find and the schema your own cluster publishes.
+
+    With -f FILE the same tree edits YAML manifests: every value is checked
+    against the schema and common Kubernetes rules as you type, and saving
+    rewrites only the lines you changed. --check prints the problems for CI.
+
+    It only reads discovery and OpenAPI schemas from the cluster, never
+    objects, and never changes anything in the cluster.
+  caveats: |
+    The schema browser needs a cluster that serves OpenAPI v3
+    (Kubernetes 1.27 or newer) and a terminal of at least 60x10.
+
+    Start with:
+      kubectl curio              # list of resources
+      kubectl curio deploy.spec  # a field of a resource
+      kubectl curio -f FILE      # edit a manifest
+  platforms:
+  - selector:
+      matchLabels:
+        os: linux
+        arch: amd64
+    {{addURIAndSha "https://github.com/ninlil/kubectl-curio/releases/download/{{ .TagName }}/kubectl-curio_{{ .TagName }}_linux_amd64.tar.gz" .TagName }}
+    bin: kubectl-curio
+  - selector:
+      matchLabels:
+        os: linux
+        arch: arm64
+    {{addURIAndSha "https://github.com/ninlil/kubectl-curio/releases/download/{{ .TagName }}/kubectl-curio_{{ .TagName }}_linux_arm64.tar.gz" .TagName }}
+    bin: kubectl-curio
+  - selector:
+      matchLabels:
+        os: darwin
+        arch: amd64
+    {{addURIAndSha "https://github.com/ninlil/kubectl-curio/releases/download/{{ .TagName }}/kubectl-curio_{{ .TagName }}_darwin_amd64.tar.gz" .TagName }}
+    bin: kubectl-curio
+  - selector:
+      matchLabels:
+        os: darwin
+        arch: arm64
+    {{addURIAndSha "https://github.com/ninlil/kubectl-curio/releases/download/{{ .TagName }}/kubectl-curio_{{ .TagName }}_darwin_arm64.tar.gz" .TagName }}
+    bin: kubectl-curio
+  - selector:
+      matchLabels:
+        os: windows
+        arch: amd64
+    {{addURIAndSha "https://github.com/ninlil/kubectl-curio/releases/download/{{ .TagName }}/kubectl-curio_{{ .TagName }}_windows_amd64.zip" .TagName }}
+    bin: kubectl-curio.exe
+  - selector:
+      matchLabels:
+        os: windows
+        arch: arm64
+    {{addURIAndSha "https://github.com/ninlil/kubectl-curio/releases/download/{{ .TagName }}/kubectl-curio_{{ .TagName }}_windows_arm64.zip" .TagName }}
+    bin: kubectl-curio.exe
