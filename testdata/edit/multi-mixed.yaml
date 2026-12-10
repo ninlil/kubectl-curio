@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: first
+data:
+  a: "1"
+---
+just a scalar
+---
+- a list
+- of text
+---
+name: no kind or version
+---
+apiVersion: example.com/v9
+kind: Gadget
+metadata:
+  name: g1

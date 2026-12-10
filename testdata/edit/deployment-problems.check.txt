@@ -1,0 +1,19 @@
+testdata/edit/deployment-problems.yaml:5: error: metadata.name: "Web_App" is not a valid Deployment name: a lowercase RFC 1123 subdomain must consist of lower case alphanumeric characters, '-' or '.', and must start and end with an alphanumeric character
+testdata/edit/deployment-problems.yaml:6: error: metadata.namespace: "Team_A" is not a valid namespace: a lowercase RFC 1123 label must consist of lower case alphanumeric characters or '-', and must start and end with an alphanumeric character
+testdata/edit/deployment-problems.yaml:9: error: metadata.labels.bad key!: "bad key!" is not a valid label key: name part must consist of alphanumeric characters, '-', '_' or '.', and must start and end with an alphanumeric character
+testdata/edit/deployment-problems.yaml:12: error: metadata.annotations.-bad: "-bad" is not a valid annotation key: name part must consist of alphanumeric characters, '-', '_' or '.', and must start and end with an alphanumeric character
+testdata/edit/deployment-problems.yaml:14: error: spec.replica: unknown field "replica"; did you mean "replicas"?
+testdata/edit/deployment-problems.yaml:15: error: spec.minReadySeconds: "-1" is below the minimum 0
+testdata/edit/deployment-problems.yaml:16: error: spec.revisionHistoryLimit: expected an integer, found a string "3"; write it without quotes
+testdata/edit/deployment-problems.yaml:18: error: spec.progressDeadlineSeconds: duplicate key "progressDeadlineSeconds" (first on line 17)
+testdata/edit/deployment-problems.yaml:19: error: spec.selector: selector does not match the pod template labels: app=web is not in spec.template.metadata.labels
+testdata/edit/deployment-problems.yaml:26: error: spec.strategy.rollingUpdate.maxUnavailable: maxUnavailable may not be 0 when maxSurge is 0
+testdata/edit/deployment-problems.yaml:33: error: spec.template.spec.containers[0].name: "Web_1" is not a valid container name: a lowercase RFC 1123 label must consist of lower case alphanumeric characters or '-', and must start and end with an alphanumeric character
+testdata/edit/deployment-problems.yaml:36: error: spec.template.spec.containers[0].ports[0].containerPort: "70000" is not a valid port number: must be between 1 and 65535, inclusive
+testdata/edit/deployment-problems.yaml:37: error: spec.template.spec.containers[0].ports[0].name: "http-port-name-too-long" is not a valid port name: must be no more than 15 characters
+testdata/edit/deployment-problems.yaml:39: warning: spec.template.spec.containers[0].env[0].name: "1LEADING_DIGIT" is accepted only by clusters with relaxed environment variable names: a valid environment variable name must consist of alphabetic characters, digits, '_', '-', or '.', and must not start with a digit
+testdata/edit/deployment-problems.yaml:41: error: spec.template.spec.containers[0].env[1].name: "A=B" is not a valid environment variable name: a valid environment variable name must consist only of printable ASCII characters other than '='
+testdata/edit/deployment-problems.yaml:43: error: spec.template.spec.containers[1].name: required field "name" is missing
+testdata/edit/deployment-problems.yaml:44: error: spec.template.spec.containers[2]: duplicate of [0]: name "Web_1"
+testdata/edit/deployment-problems.yaml:44: error: spec.template.spec.containers[2].name: "Web_1" is not a valid container name: a lowercase RFC 1123 label must consist of lower case alphanumeric characters or '-', and must start and end with an alphanumeric character
+testdata/edit/deployment-problems.yaml: 17 errors, 1 warning

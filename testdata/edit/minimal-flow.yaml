@@ -1,0 +1,2 @@
+labels: {app: web, tier: front}
+ports: [80, 443]

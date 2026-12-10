@@ -1,0 +1,7 @@
+plain: one
+single: 'two'
+double: "three"
+number: 4
+word: text
+escaped: 'it''s'
+dq: "say \"hi\""

@@ -1,0 +1,73 @@
+apiVersion: v1
+items:
+  - apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      annotations:
+        deployment.kubernetes.io/revision: "1"
+      creationTimestamp: "2026-12-01T09:00:00Z"
+      generation: 1
+      labels:
+        app: web
+      name: web
+      namespace: shop
+      resourceVersion: "1204"
+      uid: 6b2f6c3e-0f4b-4f0a-9a43-1d5a1f0e7c11
+    spec:
+      progressDeadlineSeconds: 600
+      replicas: 3
+      revisionHistoryLimit: 10
+      selector:
+        matchLabels:
+          app: web
+      strategy:
+        rollingUpdate:
+          maxSurge: 25%
+          maxUnavailable: 25%
+        type: RollingUpdate
+      template:
+        metadata:
+          creationTimestamp: null
+          labels:
+            app: web
+        spec:
+          containers:
+            - image: nginx:1.27
+              imagePullPolicy: IfNotPresent
+              name: web
+              ports:
+                - containerPort: 80
+                  protocol: TCP
+              resources: {}
+          restartPolicy: Always
+    status:
+      availableReplicas: 2
+      replicas: 2
+  - apiVersion: v1
+    kind: Service
+    metadata:
+      creationTimestamp: "2026-12-01T09:00:00Z"
+      labels:
+        app: web
+      name: web
+      namespace: shop
+      resourceVersion: "1198"
+      uid: 0c1e3c7a-52d8-4d37-8e3b-7f0d7d2b8a55
+    spec:
+      clusterIP: 10.43.12.7
+      ports:
+        - port: 80
+          protocol: TCP
+          targetPort: 81
+      selector:
+        app: web
+      type: ClusterIP
+    status:
+      loadBalancer: {}
+  - apiVersion: v1
+    kind: ConfigMap
+    metadata:
+      name: cfg
+kind: List
+metadata:
+  resourceVersion: ""

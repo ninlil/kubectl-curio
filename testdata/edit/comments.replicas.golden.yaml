@@ -1,0 +1,27 @@
+# Deployment of the web front end.
+# Owned by the platform team.
+--- # the deployment
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web # the service name
+  # labels used by the service selector
+  labels:
+    app: web
+spec:
+  # two replicas for availability
+  replicas: 4
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+    spec:
+      containers:
+      - name: web # main container
+        image: nginx:1.27
+        # pull only when missing
+        imagePullPolicy: IfNotPresent
+# end of the deployment

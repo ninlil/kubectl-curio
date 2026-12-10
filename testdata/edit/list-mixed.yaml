@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: List
+metadata:
+  resourceVersion: ""
+items:
+- apiVersion: v1
+  kind: ConfigMap
+  metadata:
+    name: first
+  data:
+    a: "1"
+- just a scalar
+- apiVersion: v1
+  kind: List
+  items: []
+- apiVersion: example.com/v9
+  kind: Gadget
+  metadata:
+    name: g1
+- apiVersion: apps/v1
+  kind: Deployment
+  metadata:
+    name: last

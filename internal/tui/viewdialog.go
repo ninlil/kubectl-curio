@@ -143,6 +143,17 @@ const (
 	viewHint  = "enter/esc/v close"
 )
 
+// viewOpen reports that the dialog is open on the current screen.
+func (m Model) viewOpen() bool {
+	switch m.state {
+	case stateTree:
+		return m.tv.overlay == overlayView
+	case stateEdit:
+		return m.ed.overlay == editOverlayView
+	}
+	return false
+}
+
 // openView opens the dialog over the screen. It clears a text selection,
 // whose screen coordinates would go stale behind the box.
 func (m *Model) openView() {

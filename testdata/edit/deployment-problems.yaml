@@ -1,0 +1,48 @@
+# One instance of each object-level and curated rule on built-in types.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: Web_App
+  namespace: Team_A
+  labels:
+    app: web
+    bad key!: x
+  annotations:
+    example.com/ok: "1"
+    -bad: x
+spec:
+  replica: 2
+  minReadySeconds: -1
+  revisionHistoryLimit: "3"
+  progressDeadlineSeconds: 600
+  progressDeadlineSeconds: 300
+  selector:
+    matchLabels:
+      app: web
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 0%
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app: web-frontend
+    spec:
+      containers:
+      - name: Web_1
+        image: nginx:1.27
+        ports:
+        - containerPort: 70000
+          name: http-port-name-too-long
+        env:
+        - name: 1LEADING_DIGIT
+          value: a
+        - name: A=B
+          value: b
+      - image: busybox
+      - name: Web_1
+        image: busybox
+status:
+  replicas: not-a-number
+  bogus: 1

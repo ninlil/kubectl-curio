@@ -1,0 +1,4 @@
+base: &base
+  size: 1
+copy: *base
+named: &n value

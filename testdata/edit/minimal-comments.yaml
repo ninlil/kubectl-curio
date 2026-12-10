@@ -1,0 +1,9 @@
+# head comment of the file
+name: web   # trailing comment
+# a comment line
+
+replicas: 3 # keep me
+
+spec:
+  # about image
+  image: "nginx:1.25"	# tab comment

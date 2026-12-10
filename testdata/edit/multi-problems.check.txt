@@ -1,0 +1,6 @@
+testdata/edit/multi-problems.yaml:6: error: spec.replicas: expected an integer, found a string "many"; write it without quotes
+testdata/edit/multi-problems.yaml:25: error: spec.ports[0].port: expected an integer, found a string "http"; write it without quotes
+testdata/edit/multi-problems.yaml:31: error: metadata.name: "Web_Config" is not a valid ConfigMap name: a lowercase RFC 1123 subdomain must consist of lower case alphanumeric characters, '-' or '.', and must start and end with an alphanumeric character
+testdata/edit/multi-problems.yaml:35: error: schema for example.org/v9 could not be loaded: no OpenAPI document for example.org/v9: group-version not served
+testdata/edit/multi-problems.yaml:40: error: not an object
+testdata/edit/multi-problems.yaml: 5 errors

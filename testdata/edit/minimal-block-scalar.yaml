@@ -1,0 +1,10 @@
+script: |
+  echo one
+  echo two
+folded: >-
+  some folded
+  text
+multi: first line
+  continued here
+quoted: "first
+  second"

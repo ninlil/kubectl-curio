@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: dup
+  name: dup2
+data:
+  a: "1"
+  a: "2"

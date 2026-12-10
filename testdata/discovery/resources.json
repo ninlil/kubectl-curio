@@ -1,0 +1,3046 @@
+{
+  "groups": [
+    {
+      "name": "",
+      "versions": [
+        {
+          "groupVersion": "v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "apiregistration.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "apiregistration.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "apiregistration.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "apps",
+      "versions": [
+        {
+          "groupVersion": "apps/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "apps/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "events.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "events.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "events.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "authentication.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "authentication.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "authentication.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "authorization.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "authorization.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "authorization.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "autoscaling",
+      "versions": [
+        {
+          "groupVersion": "autoscaling/v2",
+          "version": "v2"
+        },
+        {
+          "groupVersion": "autoscaling/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "autoscaling/v2",
+        "version": "v2"
+      }
+    },
+    {
+      "name": "batch",
+      "versions": [
+        {
+          "groupVersion": "batch/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "batch/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "certificates.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "certificates.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "certificates.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "networking.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "networking.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "networking.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "policy",
+      "versions": [
+        {
+          "groupVersion": "policy/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "policy/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "rbac.authorization.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "rbac.authorization.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "rbac.authorization.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "storage.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "storage.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "storage.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "admissionregistration.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "admissionregistration.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "admissionregistration.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "apiextensions.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "apiextensions.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "apiextensions.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "scheduling.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "scheduling.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "scheduling.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "coordination.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "coordination.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "coordination.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "node.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "node.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "node.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "discovery.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "discovery.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "discovery.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "resource.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "resource.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "resource.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "flowcontrol.apiserver.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "flowcontrol.apiserver.k8s.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "flowcontrol.apiserver.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "gateway.networking.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "gateway.networking.k8s.io/v1",
+          "version": "v1"
+        },
+        {
+          "groupVersion": "gateway.networking.k8s.io/v1beta1",
+          "version": "v1beta1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "gateway.networking.k8s.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "helm.cattle.io",
+      "versions": [
+        {
+          "groupVersion": "helm.cattle.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "helm.cattle.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "k3s.cattle.io",
+      "versions": [
+        {
+          "groupVersion": "k3s.cattle.io/v1",
+          "version": "v1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "k3s.cattle.io/v1",
+        "version": "v1"
+      }
+    },
+    {
+      "name": "hub.traefik.io",
+      "versions": [
+        {
+          "groupVersion": "hub.traefik.io/v1alpha1",
+          "version": "v1alpha1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "hub.traefik.io/v1alpha1",
+        "version": "v1alpha1"
+      }
+    },
+    {
+      "name": "traefik.io",
+      "versions": [
+        {
+          "groupVersion": "traefik.io/v1alpha1",
+          "version": "v1alpha1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "traefik.io/v1alpha1",
+        "version": "v1alpha1"
+      }
+    },
+    {
+      "name": "metrics.k8s.io",
+      "versions": [
+        {
+          "groupVersion": "metrics.k8s.io/v1beta1",
+          "version": "v1beta1"
+        }
+      ],
+      "preferredVersion": {
+        "groupVersion": "metrics.k8s.io/v1beta1",
+        "version": "v1beta1"
+      }
+    }
+  ],
+  "resourceLists": [
+    {
+      "kind": "APIResourceList",
+      "groupVersion": "v1",
+      "resources": [
+        {
+          "name": "bindings",
+          "singularName": "binding",
+          "namespaced": true,
+          "kind": "Binding",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "componentstatuses",
+          "singularName": "componentstatus",
+          "namespaced": false,
+          "kind": "ComponentStatus",
+          "verbs": [
+            "get",
+            "list"
+          ],
+          "shortNames": [
+            "cs"
+          ]
+        },
+        {
+          "name": "configmaps",
+          "singularName": "configmap",
+          "namespaced": true,
+          "kind": "ConfigMap",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "cm"
+          ],
+          "storageVersionHash": "qFsyl6wFWjQ="
+        },
+        {
+          "name": "endpoints",
+          "singularName": "endpoints",
+          "namespaced": true,
+          "kind": "Endpoints",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ep"
+          ],
+          "storageVersionHash": "fWeeMqaN/OA="
+        },
+        {
+          "name": "events",
+          "singularName": "event",
+          "namespaced": true,
+          "kind": "Event",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ev"
+          ],
+          "storageVersionHash": "r2yiGXH7wu8="
+        },
+        {
+          "name": "limitranges",
+          "singularName": "limitrange",
+          "namespaced": true,
+          "kind": "LimitRange",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "limits"
+          ],
+          "storageVersionHash": "EBKMFVe6cwo="
+        },
+        {
+          "name": "namespaces",
+          "singularName": "namespace",
+          "namespaced": false,
+          "kind": "Namespace",
+          "verbs": [
+            "create",
+            "delete",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ns"
+          ],
+          "storageVersionHash": "Q3oi5N2YM8M="
+        },
+        {
+          "name": "namespaces/finalize",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "Namespace",
+          "verbs": [
+            "update"
+          ]
+        },
+        {
+          "name": "namespaces/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "Namespace",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "nodes",
+          "singularName": "node",
+          "namespaced": false,
+          "kind": "Node",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "no"
+          ],
+          "storageVersionHash": "XwShjMxG9Fs="
+        },
+        {
+          "name": "nodes/proxy",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "NodeProxyOptions",
+          "verbs": [
+            "create",
+            "delete",
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "nodes/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "Node",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "persistentvolumeclaims",
+          "singularName": "persistentvolumeclaim",
+          "namespaced": true,
+          "kind": "PersistentVolumeClaim",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "pvc"
+          ],
+          "storageVersionHash": "QWTyNDq0dC4="
+        },
+        {
+          "name": "persistentvolumeclaims/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PersistentVolumeClaim",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "persistentvolumes",
+          "singularName": "persistentvolume",
+          "namespaced": false,
+          "kind": "PersistentVolume",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "pv"
+          ],
+          "storageVersionHash": "HN/zwEC+JgM="
+        },
+        {
+          "name": "persistentvolumes/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "PersistentVolume",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "pods",
+          "singularName": "pod",
+          "namespaced": true,
+          "kind": "Pod",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "po"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "xPOwRZ+Yhw8="
+        },
+        {
+          "name": "pods/attach",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PodAttachOptions",
+          "verbs": [
+            "create",
+            "get"
+          ]
+        },
+        {
+          "name": "pods/binding",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Binding",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "pods/ephemeralcontainers",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Pod",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "pods/eviction",
+          "singularName": "",
+          "namespaced": true,
+          "group": "policy",
+          "version": "v1",
+          "kind": "Eviction",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "pods/exec",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PodExecOptions",
+          "verbs": [
+            "create",
+            "get"
+          ]
+        },
+        {
+          "name": "pods/log",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Pod",
+          "verbs": [
+            "get"
+          ]
+        },
+        {
+          "name": "pods/portforward",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PodPortForwardOptions",
+          "verbs": [
+            "create",
+            "get"
+          ]
+        },
+        {
+          "name": "pods/proxy",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PodProxyOptions",
+          "verbs": [
+            "create",
+            "delete",
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "pods/resize",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Pod",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "pods/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Pod",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "podtemplates",
+          "singularName": "podtemplate",
+          "namespaced": true,
+          "kind": "PodTemplate",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "LIXB2x4IFpk="
+        },
+        {
+          "name": "replicationcontrollers",
+          "singularName": "replicationcontroller",
+          "namespaced": true,
+          "kind": "ReplicationController",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "rc"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "Jond2If31h0="
+        },
+        {
+          "name": "replicationcontrollers/scale",
+          "singularName": "",
+          "namespaced": true,
+          "group": "autoscaling",
+          "version": "v1",
+          "kind": "Scale",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "replicationcontrollers/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "ReplicationController",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "resourcequotas",
+          "singularName": "resourcequota",
+          "namespaced": true,
+          "kind": "ResourceQuota",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "quota"
+          ],
+          "storageVersionHash": "8uhSgffRX6w="
+        },
+        {
+          "name": "resourcequotas/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "ResourceQuota",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "secrets",
+          "singularName": "secret",
+          "namespaced": true,
+          "kind": "Secret",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "S6u1pOWzb84="
+        },
+        {
+          "name": "serviceaccounts",
+          "singularName": "serviceaccount",
+          "namespaced": true,
+          "kind": "ServiceAccount",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "sa"
+          ],
+          "storageVersionHash": "pbx9ZvyFpBE="
+        },
+        {
+          "name": "serviceaccounts/token",
+          "singularName": "",
+          "namespaced": true,
+          "group": "authentication.k8s.io",
+          "version": "v1",
+          "kind": "TokenRequest",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "services",
+          "singularName": "service",
+          "namespaced": true,
+          "kind": "Service",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "svc"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "0/CO1lhkEBI="
+        },
+        {
+          "name": "services/proxy",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "ServiceProxyOptions",
+          "verbs": [
+            "create",
+            "delete",
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "services/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Service",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "apiregistration.k8s.io/v1",
+      "resources": [
+        {
+          "name": "apiservices",
+          "singularName": "apiservice",
+          "namespaced": false,
+          "kind": "APIService",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "api-extensions"
+          ],
+          "storageVersionHash": "InPBPD7+PqM="
+        },
+        {
+          "name": "apiservices/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "APIService",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "apps/v1",
+      "resources": [
+        {
+          "name": "controllerrevisions",
+          "singularName": "controllerrevision",
+          "namespaced": true,
+          "kind": "ControllerRevision",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "85nkx63pcBU="
+        },
+        {
+          "name": "daemonsets",
+          "singularName": "daemonset",
+          "namespaced": true,
+          "kind": "DaemonSet",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ds"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "dd7pWHUlMKQ="
+        },
+        {
+          "name": "daemonsets/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "DaemonSet",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "deployments",
+          "singularName": "deployment",
+          "namespaced": true,
+          "kind": "Deployment",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "deploy"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "8aSe+NMegvE="
+        },
+        {
+          "name": "deployments/scale",
+          "singularName": "",
+          "namespaced": true,
+          "group": "autoscaling",
+          "version": "v1",
+          "kind": "Scale",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "deployments/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Deployment",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "replicasets",
+          "singularName": "replicaset",
+          "namespaced": true,
+          "kind": "ReplicaSet",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "rs"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "P1RzHs8/mWQ="
+        },
+        {
+          "name": "replicasets/scale",
+          "singularName": "",
+          "namespaced": true,
+          "group": "autoscaling",
+          "version": "v1",
+          "kind": "Scale",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "replicasets/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "ReplicaSet",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "statefulsets",
+          "singularName": "statefulset",
+          "namespaced": true,
+          "kind": "StatefulSet",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "sts"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "H+vl74LkKdo="
+        },
+        {
+          "name": "statefulsets/scale",
+          "singularName": "",
+          "namespaced": true,
+          "group": "autoscaling",
+          "version": "v1",
+          "kind": "Scale",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "statefulsets/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "StatefulSet",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "events.k8s.io/v1",
+      "resources": [
+        {
+          "name": "events",
+          "singularName": "event",
+          "namespaced": true,
+          "kind": "Event",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ev"
+          ],
+          "storageVersionHash": "r2yiGXH7wu8="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "authentication.k8s.io/v1",
+      "resources": [
+        {
+          "name": "selfsubjectreviews",
+          "singularName": "selfsubjectreview",
+          "namespaced": false,
+          "kind": "SelfSubjectReview",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "tokenreviews",
+          "singularName": "tokenreview",
+          "namespaced": false,
+          "kind": "TokenReview",
+          "verbs": [
+            "create"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "authorization.k8s.io/v1",
+      "resources": [
+        {
+          "name": "localsubjectaccessreviews",
+          "singularName": "localsubjectaccessreview",
+          "namespaced": true,
+          "kind": "LocalSubjectAccessReview",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "selfsubjectaccessreviews",
+          "singularName": "selfsubjectaccessreview",
+          "namespaced": false,
+          "kind": "SelfSubjectAccessReview",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "selfsubjectrulesreviews",
+          "singularName": "selfsubjectrulesreview",
+          "namespaced": false,
+          "kind": "SelfSubjectRulesReview",
+          "verbs": [
+            "create"
+          ]
+        },
+        {
+          "name": "subjectaccessreviews",
+          "singularName": "subjectaccessreview",
+          "namespaced": false,
+          "kind": "SubjectAccessReview",
+          "verbs": [
+            "create"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "autoscaling/v2",
+      "resources": [
+        {
+          "name": "horizontalpodautoscalers",
+          "singularName": "horizontalpodautoscaler",
+          "namespaced": true,
+          "kind": "HorizontalPodAutoscaler",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "hpa"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "qwQve8ut294="
+        },
+        {
+          "name": "horizontalpodautoscalers/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "HorizontalPodAutoscaler",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "autoscaling/v1",
+      "resources": [
+        {
+          "name": "horizontalpodautoscalers",
+          "singularName": "horizontalpodautoscaler",
+          "namespaced": true,
+          "kind": "HorizontalPodAutoscaler",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "hpa"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "qwQve8ut294="
+        },
+        {
+          "name": "horizontalpodautoscalers/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "HorizontalPodAutoscaler",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "batch/v1",
+      "resources": [
+        {
+          "name": "cronjobs",
+          "singularName": "cronjob",
+          "namespaced": true,
+          "kind": "CronJob",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "cj"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "sd5LIXh4Fjs="
+        },
+        {
+          "name": "cronjobs/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "CronJob",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "jobs",
+          "singularName": "job",
+          "namespaced": true,
+          "kind": "Job",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "all"
+          ],
+          "storageVersionHash": "mudhfqk/qZY="
+        },
+        {
+          "name": "jobs/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Job",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "certificates.k8s.io/v1",
+      "resources": [
+        {
+          "name": "certificatesigningrequests",
+          "singularName": "certificatesigningrequest",
+          "namespaced": false,
+          "kind": "CertificateSigningRequest",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "csr"
+          ],
+          "storageVersionHash": "95fRKMXA+00="
+        },
+        {
+          "name": "certificatesigningrequests/approval",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "CertificateSigningRequest",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "certificatesigningrequests/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "CertificateSigningRequest",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "networking.k8s.io/v1",
+      "resources": [
+        {
+          "name": "ingressclasses",
+          "singularName": "ingressclass",
+          "namespaced": false,
+          "kind": "IngressClass",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "l/iqIbDgFyQ="
+        },
+        {
+          "name": "ingresses",
+          "singularName": "ingress",
+          "namespaced": true,
+          "kind": "Ingress",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ing"
+          ],
+          "storageVersionHash": "39NQlfNR+bo="
+        },
+        {
+          "name": "ingresses/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Ingress",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "ipaddresses",
+          "singularName": "ipaddress",
+          "namespaced": false,
+          "kind": "IPAddress",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "ip"
+          ],
+          "storageVersionHash": "3f/plJFChNE="
+        },
+        {
+          "name": "networkpolicies",
+          "singularName": "networkpolicy",
+          "namespaced": true,
+          "kind": "NetworkPolicy",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "netpol"
+          ],
+          "storageVersionHash": "YpfwF18m1G8="
+        },
+        {
+          "name": "servicecidrs",
+          "singularName": "servicecidr",
+          "namespaced": false,
+          "kind": "ServiceCIDR",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "gNLvruQhW2g="
+        },
+        {
+          "name": "servicecidrs/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "ServiceCIDR",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "policy/v1",
+      "resources": [
+        {
+          "name": "poddisruptionbudgets",
+          "singularName": "poddisruptionbudget",
+          "namespaced": true,
+          "kind": "PodDisruptionBudget",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "pdb"
+          ],
+          "storageVersionHash": "EVWiDmWqyJw="
+        },
+        {
+          "name": "poddisruptionbudgets/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PodDisruptionBudget",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "rbac.authorization.k8s.io/v1",
+      "resources": [
+        {
+          "name": "clusterrolebindings",
+          "singularName": "clusterrolebinding",
+          "namespaced": false,
+          "kind": "ClusterRoleBinding",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "48tpQ8gZHFc="
+        },
+        {
+          "name": "clusterroles",
+          "singularName": "clusterrole",
+          "namespaced": false,
+          "kind": "ClusterRole",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "bYE5ZWDrJ44="
+        },
+        {
+          "name": "rolebindings",
+          "singularName": "rolebinding",
+          "namespaced": true,
+          "kind": "RoleBinding",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "eGsCzGH6b1g="
+        },
+        {
+          "name": "roles",
+          "singularName": "role",
+          "namespaced": true,
+          "kind": "Role",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "7FuwZcIIItM="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "storage.k8s.io/v1",
+      "resources": [
+        {
+          "name": "csidrivers",
+          "singularName": "csidriver",
+          "namespaced": false,
+          "kind": "CSIDriver",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "hL6j/rwBV5w="
+        },
+        {
+          "name": "csinodes",
+          "singularName": "csinode",
+          "namespaced": false,
+          "kind": "CSINode",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "Pe62DkZtjuo="
+        },
+        {
+          "name": "csistoragecapacities",
+          "singularName": "csistoragecapacity",
+          "namespaced": true,
+          "kind": "CSIStorageCapacity",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "xeVl+2Ly1kE="
+        },
+        {
+          "name": "storageclasses",
+          "singularName": "storageclass",
+          "namespaced": false,
+          "kind": "StorageClass",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "sc"
+          ],
+          "storageVersionHash": "K+m6uJwbjGY="
+        },
+        {
+          "name": "volumeattachments",
+          "singularName": "volumeattachment",
+          "namespaced": false,
+          "kind": "VolumeAttachment",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "tJx/ezt6UDU="
+        },
+        {
+          "name": "volumeattachments/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "VolumeAttachment",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "volumeattributesclasses",
+          "singularName": "volumeattributesclass",
+          "namespaced": false,
+          "kind": "VolumeAttributesClass",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "vac"
+          ],
+          "storageVersionHash": "Bl3MtjZ/n/s="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "admissionregistration.k8s.io/v1",
+      "resources": [
+        {
+          "name": "mutatingwebhookconfigurations",
+          "singularName": "mutatingwebhookconfiguration",
+          "namespaced": false,
+          "kind": "MutatingWebhookConfiguration",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "api-extensions"
+          ],
+          "storageVersionHash": "Sqi0GUgDaX0="
+        },
+        {
+          "name": "validatingadmissionpolicies",
+          "singularName": "validatingadmissionpolicy",
+          "namespaced": false,
+          "kind": "ValidatingAdmissionPolicy",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "api-extensions"
+          ],
+          "storageVersionHash": "6OxvlMmQ6is="
+        },
+        {
+          "name": "validatingadmissionpolicies/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "ValidatingAdmissionPolicy",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "validatingadmissionpolicybindings",
+          "singularName": "validatingadmissionpolicybinding",
+          "namespaced": false,
+          "kind": "ValidatingAdmissionPolicyBinding",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "api-extensions"
+          ],
+          "storageVersionHash": "v9715VZqakg="
+        },
+        {
+          "name": "validatingwebhookconfigurations",
+          "singularName": "validatingwebhookconfiguration",
+          "namespaced": false,
+          "kind": "ValidatingWebhookConfiguration",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "api-extensions"
+          ],
+          "storageVersionHash": "B0wHjQmsGNk="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "apiextensions.k8s.io/v1",
+      "resources": [
+        {
+          "name": "customresourcedefinitions",
+          "singularName": "customresourcedefinition",
+          "namespaced": false,
+          "kind": "CustomResourceDefinition",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "crd",
+            "crds"
+          ],
+          "categories": [
+            "api-extensions"
+          ],
+          "storageVersionHash": "jfWCUB31mvA="
+        },
+        {
+          "name": "customresourcedefinitions/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "CustomResourceDefinition",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "scheduling.k8s.io/v1",
+      "resources": [
+        {
+          "name": "priorityclasses",
+          "singularName": "priorityclass",
+          "namespaced": false,
+          "kind": "PriorityClass",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "pc"
+          ],
+          "storageVersionHash": "1QwjyaZjj3Y="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "coordination.k8s.io/v1",
+      "resources": [
+        {
+          "name": "leases",
+          "singularName": "lease",
+          "namespaced": true,
+          "kind": "Lease",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "gqkMMb/YqFM="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "node.k8s.io/v1",
+      "resources": [
+        {
+          "name": "runtimeclasses",
+          "singularName": "runtimeclass",
+          "namespaced": false,
+          "kind": "RuntimeClass",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "WQTu1GL3T2Q="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "discovery.k8s.io/v1",
+      "resources": [
+        {
+          "name": "endpointslices",
+          "singularName": "endpointslice",
+          "namespaced": true,
+          "kind": "EndpointSlice",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "qgS0xkrxYAI="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "resource.k8s.io/v1",
+      "resources": [
+        {
+          "name": "deviceclasses",
+          "singularName": "deviceclass",
+          "namespaced": false,
+          "kind": "DeviceClass",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "weQRMT6DeYM="
+        },
+        {
+          "name": "resourceclaims",
+          "singularName": "resourceclaim",
+          "namespaced": true,
+          "kind": "ResourceClaim",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "EJAWH5WrAYg="
+        },
+        {
+          "name": "resourceclaims/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "ResourceClaim",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "resourceclaimtemplates",
+          "singularName": "resourceclaimtemplate",
+          "namespaced": true,
+          "kind": "ResourceClaimTemplate",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "24m0okHrUtk="
+        },
+        {
+          "name": "resourceslices",
+          "singularName": "resourceslice",
+          "namespaced": false,
+          "kind": "ResourceSlice",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "z6Bc9vgk6yE="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "flowcontrol.apiserver.k8s.io/v1",
+      "resources": [
+        {
+          "name": "flowschemas",
+          "singularName": "flowschema",
+          "namespaced": false,
+          "kind": "FlowSchema",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "GJVAJZSZBIw="
+        },
+        {
+          "name": "flowschemas/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "FlowSchema",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "prioritylevelconfigurations",
+          "singularName": "prioritylevelconfiguration",
+          "namespaced": false,
+          "kind": "PriorityLevelConfiguration",
+          "verbs": [
+            "create",
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "Kir5PVfvNeI="
+        },
+        {
+          "name": "prioritylevelconfigurations/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "PriorityLevelConfiguration",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "gateway.networking.k8s.io/v1",
+      "resources": [
+        {
+          "name": "grpcroutes",
+          "singularName": "grpcroute",
+          "namespaced": true,
+          "kind": "GRPCRoute",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "bkxdI4yJ1yQ="
+        },
+        {
+          "name": "grpcroutes/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "GRPCRoute",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "httproutes",
+          "singularName": "httproute",
+          "namespaced": true,
+          "kind": "HTTPRoute",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "s9TOoTqdPlk="
+        },
+        {
+          "name": "httproutes/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "HTTPRoute",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "gateways",
+          "singularName": "gateway",
+          "namespaced": true,
+          "kind": "Gateway",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "gtw"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "vTT6VZ2LmOo="
+        },
+        {
+          "name": "gateways/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Gateway",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "backendtlspolicies",
+          "singularName": "backendtlspolicy",
+          "namespaced": true,
+          "kind": "BackendTLSPolicy",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "btlspolicy"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "vsBTDJQ6XLo="
+        },
+        {
+          "name": "backendtlspolicies/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "BackendTLSPolicy",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "gatewayclasses",
+          "singularName": "gatewayclass",
+          "namespaced": false,
+          "kind": "GatewayClass",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "gc"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "YwVCumQdey0="
+        },
+        {
+          "name": "gatewayclasses/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "GatewayClass",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "gateway.networking.k8s.io/v1beta1",
+      "resources": [
+        {
+          "name": "gatewayclasses",
+          "singularName": "gatewayclass",
+          "namespaced": false,
+          "kind": "GatewayClass",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "gc"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "YwVCumQdey0="
+        },
+        {
+          "name": "gatewayclasses/status",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "GatewayClass",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "referencegrants",
+          "singularName": "referencegrant",
+          "namespaced": true,
+          "kind": "ReferenceGrant",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "refgrant"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "yiMy9EZI11Y="
+        },
+        {
+          "name": "httproutes",
+          "singularName": "httproute",
+          "namespaced": true,
+          "kind": "HTTPRoute",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "s9TOoTqdPlk="
+        },
+        {
+          "name": "httproutes/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "HTTPRoute",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        },
+        {
+          "name": "gateways",
+          "singularName": "gateway",
+          "namespaced": true,
+          "kind": "Gateway",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "shortNames": [
+            "gtw"
+          ],
+          "categories": [
+            "gateway-api"
+          ],
+          "storageVersionHash": "vTT6VZ2LmOo="
+        },
+        {
+          "name": "gateways/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "Gateway",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "helm.cattle.io/v1",
+      "resources": [
+        {
+          "name": "helmchartconfigs",
+          "singularName": "helmchartconfig",
+          "namespaced": true,
+          "kind": "HelmChartConfig",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "j2rtIXmliow="
+        },
+        {
+          "name": "helmcharts",
+          "singularName": "helmchart",
+          "namespaced": true,
+          "kind": "HelmChart",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "172ywkc2krU="
+        },
+        {
+          "name": "helmcharts/status",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "HelmChart",
+          "verbs": [
+            "get",
+            "patch",
+            "update"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "k3s.cattle.io/v1",
+      "resources": [
+        {
+          "name": "addons",
+          "singularName": "addon",
+          "namespaced": true,
+          "kind": "Addon",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "tPDZYuNRr1o="
+        },
+        {
+          "name": "etcdsnapshotfiles",
+          "singularName": "etcdsnapshotfile",
+          "namespaced": false,
+          "kind": "ETCDSnapshotFile",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "5Kx/jZUidRQ="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "hub.traefik.io/v1alpha1",
+      "resources": [
+        {
+          "name": "apiplans",
+          "singularName": "apiplan",
+          "namespaced": true,
+          "kind": "APIPlan",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "mN/z9aJKY20="
+        },
+        {
+          "name": "apis",
+          "singularName": "api",
+          "namespaced": true,
+          "kind": "API",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "iCABFcxEszw="
+        },
+        {
+          "name": "apiversions",
+          "singularName": "apiversion",
+          "namespaced": true,
+          "kind": "APIVersion",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "fcil1EhHie8="
+        },
+        {
+          "name": "accesscontrolpolicies",
+          "singularName": "accesscontrolpolicy",
+          "namespaced": false,
+          "kind": "AccessControlPolicy",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "4LE+97bv5ok="
+        },
+        {
+          "name": "apicatalogitems",
+          "singularName": "apicatalogitem",
+          "namespaced": true,
+          "kind": "APICatalogItem",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "tXScKN1dDBg="
+        },
+        {
+          "name": "aiservices",
+          "singularName": "aiservice",
+          "namespaced": true,
+          "kind": "AIService",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "kJR4y7h79xs="
+        },
+        {
+          "name": "apiportals",
+          "singularName": "apiportal",
+          "namespaced": true,
+          "kind": "APIPortal",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "RSPspukGkDM="
+        },
+        {
+          "name": "managedapplications",
+          "singularName": "managedapplication",
+          "namespaced": true,
+          "kind": "ManagedApplication",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "wfNIaBcFFmA="
+        },
+        {
+          "name": "apibundles",
+          "singularName": "apibundle",
+          "namespaced": true,
+          "kind": "APIBundle",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "O+foFg1z/MI="
+        },
+        {
+          "name": "apiratelimits",
+          "singularName": "apiratelimit",
+          "namespaced": true,
+          "kind": "APIRateLimit",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "b/te+yrdkmA="
+        },
+        {
+          "name": "managedsubscriptions",
+          "singularName": "managedsubscription",
+          "namespaced": true,
+          "kind": "ManagedSubscription",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "2o64uiKSXNk="
+        },
+        {
+          "name": "apiauths",
+          "singularName": "apiauth",
+          "namespaced": true,
+          "kind": "APIAuth",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "Y8wFRYMsvz4="
+        },
+        {
+          "name": "apiportalauths",
+          "singularName": "apiportalauth",
+          "namespaced": true,
+          "kind": "APIPortalAuth",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "ahZ04s78NOU="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "traefik.io/v1alpha1",
+      "resources": [
+        {
+          "name": "ingressroutetcps",
+          "singularName": "ingressroutetcp",
+          "namespaced": true,
+          "kind": "IngressRouteTCP",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "R89g/XdBCrA="
+        },
+        {
+          "name": "serverstransporttcps",
+          "singularName": "serverstransporttcp",
+          "namespaced": true,
+          "kind": "ServersTransportTCP",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "q87tZkNbPx0="
+        },
+        {
+          "name": "tlsoptions",
+          "singularName": "tlsoption",
+          "namespaced": true,
+          "kind": "TLSOption",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "GsZN4eFqYAo="
+        },
+        {
+          "name": "serverstransports",
+          "singularName": "serverstransport",
+          "namespaced": true,
+          "kind": "ServersTransport",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "ag+AV1+x45c="
+        },
+        {
+          "name": "tlsstores",
+          "singularName": "tlsstore",
+          "namespaced": true,
+          "kind": "TLSStore",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "B3C6I4HD2vU="
+        },
+        {
+          "name": "ingressrouteudps",
+          "singularName": "ingressrouteudp",
+          "namespaced": true,
+          "kind": "IngressRouteUDP",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "dIcJCHnn4qk="
+        },
+        {
+          "name": "middlewares",
+          "singularName": "middleware",
+          "namespaced": true,
+          "kind": "Middleware",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "1qBMzUK3WAg="
+        },
+        {
+          "name": "ingressroutes",
+          "singularName": "ingressroute",
+          "namespaced": true,
+          "kind": "IngressRoute",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "LV7jvOmZkuU="
+        },
+        {
+          "name": "traefikservices",
+          "singularName": "traefikservice",
+          "namespaced": true,
+          "kind": "TraefikService",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "SE1AVlboAtE="
+        },
+        {
+          "name": "middlewaretcps",
+          "singularName": "middlewaretcp",
+          "namespaced": true,
+          "kind": "MiddlewareTCP",
+          "verbs": [
+            "delete",
+            "deletecollection",
+            "get",
+            "list",
+            "patch",
+            "create",
+            "update",
+            "watch"
+          ],
+          "storageVersionHash": "R8XqAJq6mkw="
+        }
+      ]
+    },
+    {
+      "kind": "APIResourceList",
+      "apiVersion": "v1",
+      "groupVersion": "metrics.k8s.io/v1beta1",
+      "resources": [
+        {
+          "name": "nodes",
+          "singularName": "",
+          "namespaced": false,
+          "kind": "NodeMetrics",
+          "verbs": [
+            "get",
+            "list"
+          ]
+        },
+        {
+          "name": "pods",
+          "singularName": "",
+          "namespaced": true,
+          "kind": "PodMetrics",
+          "verbs": [
+            "get",
+            "list"
+          ]
+        }
+      ]
+    }
+  ]
+}

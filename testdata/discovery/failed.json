@@ -1,0 +1,6 @@
+[
+  {
+    "groupVersion": "metrics.k8s.io/v1beta1",
+    "reason": "the server is currently unable to handle the request"
+  }
+]

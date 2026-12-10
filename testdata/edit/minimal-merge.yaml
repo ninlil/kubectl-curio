@@ -1,0 +1,5 @@
+defaults: &defaults
+  size: 1
+item:
+  <<: *defaults
+  name: x

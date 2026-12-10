@@ -1,0 +1,5 @@
+testdata/edit/multi-mixed.yaml:8: error: not an object
+testdata/edit/multi-mixed.yaml:10: error: not an object
+testdata/edit/multi-mixed.yaml:13: error: not an object
+testdata/edit/multi-mixed.yaml:15: error: schema for example.com/v9 could not be loaded: no OpenAPI document for example.com/v9: group-version not served
+testdata/edit/multi-mixed.yaml: 4 errors

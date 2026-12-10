@@ -1,0 +1,62 @@
+version: '3'
+
+vars:
+  BINARY: kubectl-curio
+
+tasks:
+  default:
+    cmds:
+      - task --list
+
+  build:
+    desc: Build the plugin binary (kubectl/krew require the kubectl-<name> form)
+    cmds:
+      - go build -o ./{{.BINARY}} .
+
+  test:
+    desc: Run unit tests (no cluster required)
+    cmds:
+      - go test ./...
+
+  race:
+    desc: Run every package once under the race detector
+    cmds:
+      - go test -race -count=1 ./...
+
+  vet:
+    desc: Run go vet (golangci-lint also runs it; this is the quick version)
+    cmds:
+      - go vet ./...
+
+  lint:
+    desc: Run golangci-lint with .golangci.yml
+    cmds:
+      - golangci-lint run ./...
+
+  fmt:
+    desc: Format code with the formatters configured in .golangci.yml
+    cmds:
+      - golangci-lint fmt ./...
+
+  vuln:
+    desc: Check the code and dependencies for known vulnerabilities
+    cmds:
+      - govulncheck ./...
+
+  trivy:
+    desc: Scan the repository for vulnerable dependencies, secrets and misconfigurations
+    cmds:
+      - trivy fs --scanners vuln,secret --skip-dirs dist --skip-files {{.BINARY}} --exit-code 1 --quiet .
+      # testdata manifests are test input, not deployable, so skip them for misconfig
+      - trivy fs --scanners misconfig --skip-dirs dist,testdata --exit-code 1 --quiet .
+
+  check:
+    desc: Everything that must pass before a change is done
+    cmds:
+      - go mod tidy -diff
+      - task: lint
+      - task: test
+      - task: vuln
+      - task: trivy
+      - task: build
+

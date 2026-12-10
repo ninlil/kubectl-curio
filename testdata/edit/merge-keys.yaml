@@ -1,0 +1,14 @@
+# Merge keys and anchors: the merged keys count as present and are not duplicates.
+apiVersion: example.com/v1
+kind: Widget
+metadata:
+  name: merged
+spec:
+  <<: &required
+    retriesMissing: present
+    retries: 1
+  retries: 2
+  count: 2
+  labels: &lab
+    a: x
+  tags: *lab

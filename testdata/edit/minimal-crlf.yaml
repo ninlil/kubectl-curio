@@ -1,0 +1,4 @@
+name: web
+replicas: 3
+labels:
+  app: web # note

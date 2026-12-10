@@ -1,0 +1,13 @@
+---
+# only a comment in this document
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: other
+data:
+  level: debug
+---
+...
+---
+# trailing comment-only document

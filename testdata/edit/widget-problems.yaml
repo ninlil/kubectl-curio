@@ -1,0 +1,28 @@
+# The CRD rules of the hand-written Widget (testdata/openapi/crd-constraints.json).
+apiVersion: example.com/v1
+kind: Widget
+metadata:
+  name: w1
+spec:
+  count: 20
+  keywords: [a, b, a]
+  items:
+  - name: x
+    port: 1
+  - name: x
+  - port: 3
+  - name: z
+  labels:
+    a: x
+    b: y
+    c: toolong
+  unique: [1, 2, 1]
+  choice:
+    kind: A
+    b: x
+  free:
+    anything: 1
+  nullableText: null
+  deprecatedKnob: x
+  colour: red
+  size: 1Gi

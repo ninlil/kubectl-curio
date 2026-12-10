@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Hand-written CRD schema with validation keywords (editor tests)",
+    "version": "v0.1.0"
+  },
+  "paths": {
+    "/apis/example.com/v1/widgets": {
+      "get": {
+        "x-kubernetes-action": "list",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/com.example.v1.WidgetList" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "com.example.v1.Widget": {
+        "type": "object",
+        "description": "Widget is a test resource.",
+        "properties": {
+          "apiVersion": { "type": "string", "description": "APIVersion defines the versioned schema of this representation of an object." },
+          "kind": { "type": "string", "description": "Kind is a string value representing the REST resource this object represents." },
+          "metadata": { "$ref": "#/components/schemas/io.k8s.apimachinery.pkg.apis.meta.v1.ObjectMeta" },
+          "spec": {
+            "description": "Spec of the widget.",
+            "allOf": [ { "$ref": "#/components/schemas/com.example.v1.WidgetSpec" } ]
+          },
+          "status": {
+            "type": "object",
+            "properties": {
+              "ready": { "type": "boolean" }
+            }
+          }
+        },
+        "x-kubernetes-group-version-kind": [
+          { "group": "example.com", "kind": "Widget", "version": "v1" }
+        ]
+      },
+      "com.example.v1.WidgetList": {
+        "type": "object",
+        "properties": {
+          "apiVersion": { "type": "string" },
+          "items": { "type": "array", "items": { "$ref": "#/components/schemas/com.example.v1.Widget" } },
+          "kind": { "type": "string" }
+        },
+        "x-kubernetes-group-version-kind": [
+          { "group": "example.com", "kind": "WidgetList", "version": "v1" }
+        ]
+      },
+      "com.example.v1.WidgetSpec": {
+        "type": "object",
+        "x-kubernetes-validations": [
+          { "rule": "self.count <= 5 || self.mode == 'B'", "message": "large counts need mode B" },
+          { "rule": "!has(self.ratio) || self.ratio < 100", "message": "ratio below 100" }
+        ],
+        "required": ["retries", "retriesMissing"],
+        "properties": {
+          "count": { "type": "integer", "format": "int32", "minimum": 1, "maximum": 10, "default": 3 },
+          "ratio": { "type": "number", "minimum": 0, "exclusiveMinimum": true, "multipleOf": 0.5 },
+          "name": { "type": "string", "minLength": 1, "maxLength": 5, "pattern": "^[a-z]+$", "default": "" },
+          "look": { "type": "string", "pattern": "^(?=a)a$" },
+          "mode": { "type": "string", "enum": ["A", "B"], "default": "A" },
+          "when": { "type": "string", "format": "date-time" },
+          "id": { "type": "string", "format": "uuid" },
+          "ports": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "integer", "minimum": 1, "maximum": 65535 }
+          },
+          "enabled": { "type": "boolean", "default": true },
+          "size": {
+            "$ref": "#/components/schemas/io.k8s.apimachinery.pkg.api.resource.Quantity",
+            "x-kubernetes-validations": [ { "rule": "self == oldSelf", "message": "size is immutable" } ]
+          },
+          "limit": { "x-kubernetes-int-or-string": true, "anyOf": [ { "type": "integer" }, { "type": "string" } ] },
+          "exclusive": { "type": "integer", "exclusiveMaximum": 10 },
+          "tags": { "type": "object", "additionalProperties": { "type": "string" }, "maxProperties": 3, "default": {} },
+          "keywords": { "type": "array", "items": { "type": "string" }, "x-kubernetes-list-type": "set" },
+          "items": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["name"],
+              "properties": {
+                "name": { "type": "string" },
+                "port": { "type": "integer", "format": "int32" }
+              }
+            },
+            "x-kubernetes-list-type": "map",
+            "x-kubernetes-list-map-keys": ["name"]
+          },
+          "labels": {
+            "type": "object",
+            "minProperties": 1,
+            "maxProperties": 2,
+            "additionalProperties": { "type": "string", "maxLength": 5 }
+          },
+          "unique": { "type": "array", "uniqueItems": true, "items": { "type": "integer" } },
+          "choice": {
+            "type": "object",
+            "properties": {
+              "kind": { "type": "string", "enum": ["A", "B"] },
+              "a": { "type": "string" },
+              "b": { "type": "string" }
+            },
+            "x-kubernetes-unions": [
+              { "discriminator": "kind", "fields-to-discriminateBy": { "a": "A", "b": "B" } }
+            ]
+          },
+          "free": { "type": "object", "x-kubernetes-preserve-unknown-fields": true },
+          "nullableText": { "type": "string", "nullable": true },
+          "retries": { "type": "integer", "format": "int32", "default": 0 },
+          "retriesMissing": { "type": "string" },
+          "deprecatedKnob": { "type": "string", "description": "Deprecated: use count." },
+          "described": { "type": "integer", "description": "How often. Defaults to 7 (a week)." }
+        }
+      },
+      "io.k8s.apimachinery.pkg.api.resource.Quantity": {
+        "type": "string",
+        "description": "Quantity is a fixed-point representation of a number."
+      },
+      "io.k8s.apimachinery.pkg.apis.meta.v1.ObjectMeta": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "uid": { "type": "string" }
+        }
+      }
+    }
+  }
+}

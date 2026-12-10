@@ -1,0 +1,4 @@
+testdata/edit/list-mixed.yaml:12: error: not an object
+testdata/edit/list-mixed.yaml:13: error: a nested List is not supported
+testdata/edit/list-mixed.yaml:16: error: schema for example.com/v9 could not be loaded: no OpenAPI document for example.com/v9: group-version not served
+testdata/edit/list-mixed.yaml: 3 errors

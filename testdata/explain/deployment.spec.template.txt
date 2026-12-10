@@ -1,0 +1,23 @@
+GROUP:      apps
+KIND:       Deployment
+VERSION:    v1
+
+FIELD: template <PodTemplateSpec>
+
+
+DESCRIPTION:
+    Template describes the pods that will be created. The only allowed
+    template.spec.restartPolicy value is "Always".
+    PodTemplateSpec describes the data a pod should have when created from a
+    template
+    
+FIELDS:
+  metadata	<ObjectMeta>
+    Standard object's metadata. More info:
+    https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata
+
+  spec	<PodSpec>
+    Specification of the desired behavior of the pod. More info:
+    https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
+
+
